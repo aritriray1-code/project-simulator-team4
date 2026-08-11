@@ -1,5 +1,9 @@
 struct Student {
     int id;
-    char name[50];
+    char name;
     int age;
+    float cgpa;
+    char department;
+    char email;
+    char phone;
 };
