@@ -13,7 +13,7 @@ The Student Management System includes a `Student` structure with the following 
 - `char gender[10]` – Student gender.
 - `int semester` – Current student semester.
 - `int creditHours` – Completed or registered credit hours.
-- `char status[20]` – Student academic status such as Active, Inactive, or Graduated.
+- `char status[20]` – Student academic status such as Active, Inactive, or Graduatedd
 
 ## Improvements
 
