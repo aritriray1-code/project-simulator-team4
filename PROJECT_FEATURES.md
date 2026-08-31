@@ -17,7 +17,7 @@ The Student Management System includes a `Student` structure with the following 
 
 ## Improvements
 
-- Student name capacity increased from 50 to 100 characters.
+- Student name capacity increased from 50 to 100 characters...
 - Address capacity increased from 100 to 200 characters.
 - Phone number capacity increased from 20 to 25 characters.
 - Student ID field renamed from `id` to `studentId`.
